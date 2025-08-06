@@ -1,0 +1,30 @@
+.left-panel {
+  width: 25%;
+  padding: 10px;
+  background-color: #f3f3f3;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.file-list, .chat-history {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.upload-section {
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+.chat-item {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  background: #fff;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
